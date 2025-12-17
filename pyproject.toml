@@ -1,0 +1,22 @@
+[project]
+name = "tp3-app"
+version = "0.1.0"
+description = "TP3 - Application Data Interactive avec Chatbot (Streamlit/Gradio + Plotly + LiteLLM)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "streamlit",
+    "gradio",
+    "plotly",
+    "altair",
+    "duckdb",
+    "litellm",
+    "python-dotenv",
+    "pandas",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+
